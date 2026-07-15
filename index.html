@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>약물 오남용 시뮬레이션</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="fade"></div>
+
+<div id="game">
+
+    <img id="background" src="images/title.jpg">
+
+    <div id="topbar">
+
+        <div id="dayText">
+            Day 1
+        </div>
+
+        <div id="healthBox">
+
+            <span>건강상태</span>
+
+            <span id="healthIcon">
+                😊
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div id="textbox">
+
+        <h2 id="sceneTitle">
+
+            약물 오남용 시뮬레이션
+
+        </h2>
+
+        <p id="story">
+
+            당신은 감기약을 처방받은 고등학생입니다.<br><br>
+
+            하루 동안 여러 상황을 경험하며 올바른 선택을 해보세요.
+
+        </p>
+
+        <div id="choiceArea">
+
+            <button id="choice1">
+
+                시뮬레이션 시작
+
+            </button>
+
+            <button id="choice2" style="display:none;">
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="scenarios.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
